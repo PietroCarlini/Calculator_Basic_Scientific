@@ -1,0 +1,118 @@
+/* Permet de faire tenir les padding & border dans les largeurs des boites */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+/* Fait tenir les images dans leur parent et enlève l'espacement en bottom */
+img {
+    display: block;
+    max-width:100%;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background: #363636;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem;
+}
+
+.calc-card {
+    background: #ffffff;
+    border: 1px solid #e5e5e3;
+    border-radius: 12px;
+    padding: 2rem;
+    width: 100%;
+    max-width: 340px;
+}
+
+.calc-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+}
+
+.field {
+    margin-bottom: 1rem;
+}
+
+.field label {
+    display: block;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 6px;
+}
+
+.field input {
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 15px;
+    background: #f9f9f7;
+    border: 1px solid #e0e0de;
+    border-radius: 8px;
+    color: #111;
+    outline: none;
+}
+
+.field input:focus {
+    border-color: #aaa;
+}
+
+.field input[readonly] {
+    color: #666;
+}
+
+.btn-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin: 1.25rem 0;
+}
+
+.btn-grid button {
+    padding: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 8px;
+    border: 1px solid #e0e0de;
+    background: #fff;
+    color: #111;
+    cursor: pointer;
+}
+
+.btn-grid button:hover {
+    background: #f5f5f3;
+}
+
+.btn-grid button:active {
+    transform: scale(0.97);
+}
+
+.nav-link {
+    display: block;
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 13px;
+    color: #666;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #e0e0de;
+}
+
+.nav-link:hover {
+    background: #f5f5f3;
+    color: #111;
+}
